@@ -26,3 +26,13 @@
   </li>
   {%- endfor -%}
 </ul>
+
+{%- assign slackwater_utm = 'utm_source=engineering.sailingnaturali.com&utm_medium=referral&utm_campaign=sailingnaturali-site&utm_content=footer' -%}
+<nav aria-label="Slackwater">
+  <ul class="social-media-list">
+    <li><a href="https://slackwater.xyz/?{{ slackwater_utm | escape }}">Get the Slackwater app</a></li>
+    <li><a href="https://slackwater.xyz/tides/ca/bc/victoria/?{{ slackwater_utm | escape }}">Victoria tides</a></li>
+    <li><a href="https://slackwater.xyz/tides/ca/bc/vancouver/?{{ slackwater_utm | escape }}">Vancouver tides</a></li>
+    <li><a href="https://slackwater.xyz/tides/us/ma/boston/?{{ slackwater_utm | escape }}">Boston tides</a></li>
+  </ul>
+</nav>
